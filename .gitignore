@@ -1,0 +1,29 @@
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Firebase service accounts (never commit)
+**/serviceAccountKey.json
+**/*serviceAccount*.json
+
+# Nuxt build/dev outputs
+**/.nuxt
+**/.output
+**/.data
+**/.nitro
+**/.cache
+**/dist
+
+# Logs
+**/logs
+**/*.log
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.fleet
+.idea
